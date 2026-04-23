@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shop — Laptop Store</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="index.html" title="Laptop Store - Home">
+        <img
+          src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&amp;fit=crop&amp;w=160&amp;h=120&amp;q=80"
+          alt="Laptop Store"
+          width="160"
+          height="120"
+          decoding="async"
+        />
+      </a>
+      <nav class="main-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="shop.html" class="active">Shop</a>
+        <a href="deals.html">Deals</a>
+        <a href="blog.html">Blog</a>
+        <a href="support.html">Support</a>
+        <a href="account.html">Account</a>
+      </nav>
+      <div class="header-search">
+        <label class="visually-hidden" for="search-q">Search</label>
+        <input id="search-q" type="search" placeholder="Search" aria-label="Search" />
+        <button type="button" class="search-btn" aria-label="Search">🔍</button>
+        <a class="cart-link" href="cart.html">Cart</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="page-header">
+    <div class="wrap">
+      <h1>Shop</h1>
+      <p style="margin: 0.5rem 0 0; color: var(--muted); font-size: 0.95rem">Browse by brand, use case, or price. Prices shown are typical US MSRP-style retail for the configurations listed on each product page. <a href="product-detail.html">Full catalog table (all models &amp; prices)</a></p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="wrap two-col">
+      <aside class="side-nav">
+        <h3>By Brand</h3>
+        <ul>
+          <li><a href="#hp">HP</a></li>
+          <li><a href="#dell">Dell</a></li>
+          <li><a href="#lenovo">Lenovo</a></li>
+          <li><a href="#apple">Apple (MacBook)</a></li>
+          <li><a href="#asus">Asus</a></li>
+          <li><a href="#acer">Acer</a></li>
+          <li><a href="#microsoft">Microsoft</a></li>
+        </ul>
+        <h3>By Use Case</h3>
+        <ul>
+          <li><a href="#gaming">Gaming</a></li>
+          <li><a href="#student">Student</a></li>
+          <li><a href="#business">Business</a></li>
+          <li><a href="#developer">Developer</a></li>
+          <li><a href="#design">Graphic Design</a></li>
+        </ul>
+        <h3>By Price</h3>
+        <ul>
+          <li><a href="#budget">Budget</a></li>
+          <li><a href="#mid">Mid-Range</a></li>
+          <li><a href="#premium">Premium</a></li>
+        </ul>
+      </aside>
+      <div>
+        <div class="content-block" id="gaming">
+          <strong>Gaming</strong> — <a href="products/asus-rog-strix-g16.html">ASUS ROG Strix G16</a> · <a href="products/lenovo-legion-pro-5.html">Lenovo Legion Pro 5</a>
+        </div>
+        <div class="content-block" id="student">
+          <strong>Student</strong> — <a href="products/acer-aspire-5.html">Acer Aspire 5</a> · <a href="products/hp-pavilion-15.html">HP Pavilion 15</a>
+        </div>
+        <div class="content-block" id="business">
+          <strong>Business</strong> — <a href="products/lenovo-thinkpad-e14-gen6.html">Lenovo ThinkPad E14</a> · <a href="products/dell-xps-15-9530.html">Dell XPS 15</a>
+        </div>
+        <div class="content-block" id="developer">
+          <strong>Developer</strong> — <a href="products/apple-macbook-air-13-m3.html">MacBook Air (M3)</a> · <a href="products/dell-xps-15-9530.html">Dell XPS 15</a> · <a href="products/microsoft-surface-laptop-7.html">Surface Laptop 7</a>
+        </div>
+        <div class="content-block" id="design">
+          <strong>Graphic design</strong> — <a href="products/apple-macbook-air-13-m3.html">MacBook Air (M3)</a> · <a href="products/dell-xps-15-9530.html">Dell XPS 15</a> (high-res display options vary by config)
+        </div>
+        <div class="content-block" id="budget">
+          <strong>Budget (under ~$700)</strong> — <a href="products/acer-aspire-5.html">Acer Aspire 5 — $529</a> · <a href="products/hp-pavilion-15.html">HP Pavilion 15 — $679</a>
+        </div>
+        <div class="content-block" id="mid">
+          <strong>Mid-range (~$700–$1,200)</strong> — ThinkPad E14, Surface Laptop 7, MacBook Air (see sections below)
+        </div>
+        <div class="content-block" id="premium">
+          <strong>Premium ($1,200+)</strong> — Dell XPS 15, ROG Strix G16, Legion Pro 5
+        </div>
+
+        <div class="content-block" id="apple">
+          <h2 style="margin: 0 0 1rem; font-size: 1.15rem">Apple</h2>
+          <div class="cards-3">
+            <article class="card">
+              <div class="card-img">
+                <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Apple MacBook laptop" width="800" height="600" loading="lazy" decoding="async" />
+              </div>
+              <p class="tag">M3 · 8&nbsp;GB / 256&nbsp;GB</p>
+              <h3>MacBook Air 13&quot; (M3)</h3>
+              <p class="price">$1,099.00</p>
+              <a class="btn" href="products/apple-macbook-air-13-m3.html">View Details</a>
+            </article>
+          </div>
+        </div>
+
+        <div class="content-block" id="acer">
+          <h2 style="margin: 0 0 1rem; font-size: 1.15rem">Acer</h2>
+          <div class="cards-3">
+            <article class="card">
+              <div class="card-img">
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Laptop on a work desk" width="800" height="600" loading="lazy" decoding="async" />
+              </div>
+              <p class="tag">Intel Core i5 · 15-inch</p>
+              <h3>Acer Aspire 5</h3>
+              <p class="price">$529.00 <span style="font-size: 0.85rem; color: var(--muted)">· deal $449</span></p>
+              <a class="btn" href="products/acer-aspire-5.html">View Details</a>
+            </article>
+          </div>
+        </div>
+
+        <div class="content-block" id="asus">
+          <h2 style="margin: 0 0 1rem; font-size: 1.15rem">Asus</h2>
+          <div class="cards-3">
+            <article class="card">
+              <div class="card-img">
+                <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Laptop keyboard close-up" width="800" height="600" loading="lazy" decoding="async" />
+              </div>
+              <p class="tag">RTX 4060 · Gaming</p>
+              <h3>ASUS ROG Strix G16</h3>
+              <p class="price">$1,499.00 <span style="font-size: 0.85rem; color: var(--muted)">· deal $1,299</span></p>
+              <a class="btn" href="products/asus-rog-strix-g16.html">View Details</a>
+            </article>
+          </div>
+        </div>
+
+        <div class="content-block" id="dell">
+          <h2 style="margin: 0 0 1rem; font-size: 1.15rem">Dell</h2>
+          <div class="cards-3">
+            <article class="card">
+              <div class="card-img">
+                <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Laptop displaying code" width="800" height="600" loading="lazy" decoding="async" />
+              </div>
+              <p class="tag">XPS 9530 · i7 · 16&nbsp;GB</p>
+              <h3>Dell XPS 15 (9530)</h3>
+              <p class="price">$1,599.00</p>
+              <a class="btn" href="products/dell-xps-15-9530.html">View Details</a>
+            </article>
+          </div>
+        </div>
+
+        <div class="content-block" id="hp">
+          <h2 style="margin: 0 0 1rem; font-size: 1.15rem">HP</h2>
+          <div class="cards-3">
+            <article class="card">
+              <div class="card-img">
+                <img src="https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Silver laptop" width="800" height="600" loading="lazy" decoding="async" />
+              </div>
+              <p class="tag">AMD Ryzen 7 · 15-inch</p>
+              <h3>HP Pavilion 15</h3>
+              <p class="price">$679.00 <span style="font-size: 0.85rem; color: var(--muted)">· deal $579</span></p>
+              <a class="btn" href="products/hp-pavilion-15.html">View Details</a>
+            </article>
+          </div>
+        </div>
+
+        <div class="content-block" id="lenovo">
+          <h2 style="margin: 0 0 1rem; font-size: 1.15rem">Lenovo</h2>
+          <div class="cards-3">
+            <article class="card">
+              <div class="card-img">
+                <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Laptop with coffee" width="800" height="600" loading="lazy" decoding="async" />
+              </div>
+              <p class="tag">Business · 14-inch</p>
+              <h3>ThinkPad E14 Gen 6</h3>
+              <p class="price">$849.00 <span style="font-size: 0.85rem; color: var(--muted)">· deal $749</span></p>
+              <a class="btn" href="products/lenovo-thinkpad-e14-gen6.html">View Details</a>
+            </article>
+            <article class="card">
+              <div class="card-img">
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Laptop with analytics on screen" width="800" height="600" loading="lazy" decoding="async" />
+              </div>
+              <p class="tag">RTX 4070 · Gaming</p>
+              <h3>Legion Pro 5 (16&quot;)</h3>
+              <p class="price">$1,649.00</p>
+              <a class="btn" href="products/lenovo-legion-pro-5.html">View Details</a>
+            </article>
+          </div>
+        </div>
+
+        <div class="content-block" id="microsoft">
+          <h2 style="margin: 0 0 1rem; font-size: 1.15rem">Microsoft</h2>
+          <div class="cards-3">
+            <article class="card">
+              <div class="card-img">
+                <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Laptop on wooden desk" width="800" height="600" loading="lazy" decoding="async" />
+              </div>
+              <p class="tag">Snapdragon X Elite · 13.8&quot;</p>
+              <h3>Surface Laptop (7th edition)</h3>
+              <p class="price">$999.00</p>
+              <a class="btn" href="products/microsoft-surface-laptop-7.html">View Details</a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-col">
+        <h4>About</h4>
+        <ul>
+          <li><a href="about.html#company">About Us</a></li>
+          <li><a href="about.html#mission">Mission</a></li>
+          <li><a href="about.html#team">Team</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Customer Service</h4>
+        <ul>
+          <li><a href="support.html#contact">Contact Us</a></li>
+          <li><a href="support.html#faq">FAQ</a></li>
+          <li><a href="support.html#warranty">Warranty</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="shop.html">Shop Laptops</a></li>
+          <li><a href="deals.html">Deals</a></li>
+        </ul>
+      </div>
+      <div class="footer-col newsletter">
+        <h4>Newsletter</h4>
+        <form action="#" method="get">
+          <input type="email" name="email" placeholder="Enter your email" aria-label="Email" />
+          <div><button type="submit" class="btn">Subscribe</button></div>
+        </form>
+        <p class="legal-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms &amp; Conditions</a>
+        </p>
+      </div>
+    </div>
+    <div class="wrap copyright">© 2026 Laptop Store. All rights reserved.</div>
+  </footer>
+</body>
+</html>
